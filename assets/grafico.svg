@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" role="img" aria-label="Channel fit chart">
+<rect width="880" height="460" fill="#1a0e04"/>
+<text x="40" y="46" font-family="monospace" font-size="23" font-weight="700" fill="#fff7ed">ARA 1546 — Channel fit (demo case)</text>
+<text x="40" y="74" font-family="monospace" font-size="13" fill="#fdba74">Explainer only — verify the official channel; no guarantee of protection or anonymity.</text>
+<text x="40" y="127" font-family="monospace" font-size="15" fill="#ffedd5">audit_body</text>
+<rect x="300" y="105" width="480" height="26" rx="13" fill="#431407"/>
+<rect x="300" y="105" width="480" height="26" rx="13" fill="#f97316"/>
+<text x="795" y="125" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">100</text>
+<text x="40" y="183" font-family="monospace" font-size="15" fill="#ffedd5">ombudsman</text>
+<rect x="300" y="161" width="480" height="26" rx="13" fill="#431407"/>
+<rect x="300" y="161" width="465" height="26" rx="13" fill="#f97316"/>
+<text x="795" y="181" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">97</text>
+<text x="40" y="239" font-family="monospace" font-size="15" fill="#ffedd5">prosecutor</text>
+<rect x="300" y="217" width="480" height="26" rx="13" fill="#431407"/>
+<rect x="300" y="217" width="393" height="26" rx="13" fill="#f97316"/>
+<text x="795" y="237" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">82</text>
+<text x="40" y="295" font-family="monospace" font-size="15" fill="#ffedd5">external_regulator</text>
+<rect x="300" y="273" width="480" height="26" rx="13" fill="#431407"/>
+<rect x="300" y="273" width="225" height="26" rx="13" fill="#f97316"/>
+<text x="795" y="293" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">47</text>
+<text x="40" y="351" font-family="monospace" font-size="15" fill="#ffedd5">law_enforcement</text>
+<rect x="300" y="329" width="480" height="26" rx="13" fill="#431407"/>
+<rect x="300" y="329" width="96" height="26" rx="13" fill="#f97316"/>
+<text x="795" y="349" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">20</text>
+<text x="40" y="407" font-family="monospace" font-size="15" fill="#ffedd5">labor_inspectorate</text>
+<rect x="300" y="385" width="480" height="26" rx="13" fill="#431407"/>
+<rect x="300" y="385" width="96" height="26" rx="13" fill="#f97316"/>
+<text x="795" y="405" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">20</text>
+</svg>
